@@ -36,12 +36,32 @@ Estou cursando o 4º semestre de Engenharia da Computação na PUC-Campinas. Rea
 
 ## Estudando agora
 
-- **POO com Java**
 - **Engenharia de Prompts com IA**
 
 ---
 
+## Em desenvolvimento
+
+### Puls& · você, o hemocentro e quem precisa
+`HTML` `CSS` `JavaScript` `React` `Next.js` `Supabase`
+
+Projeto pessoal: plataforma de doação de sangue que conecta hemocentros a doadores, com painel do nível de estoque por tipo sanguíneo, busca de hemocentros próximos e agendamento de doações.
+
+- Construção progressiva: protótipo no Figma, depois HTML/CSS, JavaScript e, por fim, React com Next.js
+- Planejado com histórias de usuário, modelo de dados e cuidados com a LGPD desde o início
+
+---
+
 ## Projetos Acadêmicos
+
+### [EcoTrilha](https://projeto-extensao-desenvolvimento-su.vercel.app/) 🎮 jogue online
+`Web` `Projeto de Extensão`
+
+Jogo educativo gratuito sobre desenvolvimento sustentável, com 15 fases curtas em pixel art sobre temas como ODS, clima, energia, água e resíduos.
+
+- Projeto de extensão da disciplina Desenvolvimento Sustentável na Engenharia, desenvolvido em grupo
+- Sistema de estrelas, XP, sequência diária e ranking, com progresso salvo no navegador, sem precisar de conta
+- Publicado e aberto ao público na Vercel
 
 ### [Gerenciador de Solicitações de Manutenção](https://github.com/JoaoBreganon/Gerenciador-estrutura-de-dados)
 `C` `Estruturas de Dados`
@@ -58,6 +78,22 @@ Jogo web educativo de separação de resíduos, com as seis categorias da coleta
 
 - Projeto acadêmico desenvolvido em grupo
 - Ranking de pontuações em Java e interface com recursos de acessibilidade
+
+### [Sistema de Gerenciamento de Falhas em Equipamentos Computacionais](https://github.com/Gabrieldf7/Sistema-de-Gerenciamento-de-Falhas-em-Equipamentos-Computacionais)
+`C` `Estruturas de Dados`
+
+Sistema para cadastrar equipamentos e registrar, consultar e excluir incidentes de falha, combinando tabela hash e árvore.
+
+- Projeto acadêmico desenvolvido em grupo
+- Equipamentos armazenados em tabela hash com encadeamento e incidentes organizados em árvore
+
+### [Xadrez em Java](https://github.com/guimais/projeto-programa-o-orientada-a-objetos)
+`Java` `POO`
+
+Jogo de xadrez inspirado no Video Chess do Atari, desenvolvido como Projeto Integrador da disciplina de Programação Orientada a Objetos (POO).
+
+- Projeto acadêmico desenvolvido em grupo
+- Aplicação dos conceitos de POO na modelagem do tabuleiro, das peças e das regras do jogo
 
 ---
 
